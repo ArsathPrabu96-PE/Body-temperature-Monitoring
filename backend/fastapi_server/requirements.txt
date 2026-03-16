@@ -1,0 +1,20 @@
+# FastAPI Backend Dependencies
+
+# Web Framework
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+
+# Database
+pymongo>=4.0.0
+motor>=3.3.0  # Async MongoDB driver for FastAPI
+sqlalchemy>=2.0.0  # Keep for compatibility
+
+# Validation
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# CORS
+fastapi-cors>=0.0.1
+
+# Environment Variables
+python-dotenv>=1.0.0

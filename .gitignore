@@ -1,0 +1,99 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Firmware Config (contains sensitive data)
+firmware/platformio/include/config.h
+sdk/temperature_monitor_sdk/firmware/include/config.h
+
+# Database
+*.db
+*.sqlite
+*.db-journal
+temperature_monitor.db
+temperature.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# ====================
+# DESKTOP/ONEDRIVE EXCLUSIONS
+# ====================
+
+# Parent directory references (Desktop/OneDrive)
+../*
+../../*
+../../../*
+../../*
+
+# .gemini
+.gemini/
+
+# .cursor
+.cursor/
+
+# .vscode
+../../.vscode/
+
+# Application Data
+../../AppData/
+../../../AppData/
+
+# Common Windows folders to exclude
+.Trash/
+Downloads/
+Documents/
+Pictures/
+Music/
+Videos/

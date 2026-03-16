@@ -1,0 +1,88 @@
+[build-system]
+requires = ["setuptools>=65.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "temperature-monitor-sdk"
+version = "1.0.0"
+description = "A comprehensive SDK for the Body Temperature Monitoring IoT Platform"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Body Temperature Monitoring Team", email = "support@temperature-monitor.io"}
+]
+keywords = [
+    "iot", "temperature", "monitoring", "healthcare", "ble", "bluetooth",
+    "esp32", "sensor", "medical"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Healthcare Industry",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+dependencies = [
+    "bleak>=0.20.0",
+    "requests>=2.31.0",
+    "pymongo>=4.3.0",
+    "pydantic>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+    "black>=23.0.0",
+    "flake8>=6.0.0",
+    "mypy>=1.0.0",
+    "sphinx>=6.0.0",
+    "twine>=4.0.0",
+]
+dashboard = [
+    "react>=18.0.0",
+    "react-dom>=18.0.0",
+]
+backend = [
+    "fastapi>=0.100.0",
+    "uvicorn>=0.23.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/temperature-monitor/sdk"
+Documentation = "https://temperature-monitor-sdk.readthedocs.io"
+Repository = "https://github.com/temperature-monitor/sdk"
+Issues = "https://github.com/temperature-monitor/sdk/issues"
+
+[project.scripts]
+temp-monitor = "temperature_monitor_sdk.__main__:main"
+temp-scan = "temperature_monitor_sdk.device_scanner:scan_devices"
+
+[tool.setuptools]
+packages = ["temperature_monitor_sdk"]
+
+[tool.setuptools.package-data]
+temperature_monitor_sdk = ["py.typed"]
+
+[tool.black]
+line-length = 100
+target-version = ['py38', 'py39', 'py310', 'py311']
+
+[tool.mypy]
+python_version = "3.8"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]

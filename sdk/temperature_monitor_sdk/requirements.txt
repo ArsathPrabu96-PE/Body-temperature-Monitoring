@@ -1,0 +1,29 @@
+# Temperature Monitor SDK Dependencies
+# Python >= 3.8 required
+
+# Core BLE dependencies
+bleak>=0.20.0
+
+# HTTP requests
+requests>=2.31.0
+
+# Database
+pymongo>=4.3.0
+
+# Data validation
+pydantic>=2.0.0
+
+# Async support
+asyncio-mqtt>=0.16.0
+
+# Serial communication (for firmware)
+pyserial>=3.5
+
+# JSON handling
+orjson>=3.9.0
+
+# DateTime handling
+python-dateutil>=2.8.0
+
+# Logging
+colorlog>=6.7.0
